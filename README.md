@@ -90,7 +90,3 @@ python -m tools.render_png maps/maze.cub maze-benchmark.png --frames 360
 ```
 
 Снимок в начале README получен из стартовой позиции командой `python -m tools.render_png maps/maze.cub docs/screenshot.png`.
-
-## Автор
-
-ФИО и группа — заполнить перед сдачей.
