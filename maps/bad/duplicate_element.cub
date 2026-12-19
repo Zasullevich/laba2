@@ -1,0 +1,12 @@
+F 1,2,3
+NO textures/north.png
+SO textures/south.png
+WE textures/west.png
+EA textures/east.png
+
+F 60,60,70
+C 150,190,230
+
+111
+1N1
+111
